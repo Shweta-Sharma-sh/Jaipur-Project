@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaipur Packaging | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #1f3c88;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url("https://images.unsplash.com/photo-1581092334904-4b0a59e0a9b3");
+            background-size: cover;
+            background-position: center;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #ffb703;
+            color: #000;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .hero button:hover {
+            background-color: #ffa200;
+        }
+
+        /* Products Section */
+        .section {
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 30px;
+            font-size: 30px;
+            color: #1f3c88;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f3c88;
+            color: #fff;
+            padding: 25px 40px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Jaipur Packaging</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Complete Packaging Solutions</h1>
+        <p>
+            We provide high-quality packaging materials including carry bags,
+            polythenes, cello tapes, double-sided tapes, tarpaulins, and many more.
+        </p>
+        <button onclick="showMessage()">Explore Products</button>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <h2>Our Key Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://www.securement.in/cdn/shop/files/Securement_Plain_BOPP_Tape_39841942-4ca2-479c-bc25-169c3e20fb7c.jpg?v=1736326276" alt="Packaging Tape">
+                <h3>Packaging Tapes</h3>
+                <p>Strong adhesive cello tapes and double-sided tapes.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2024/1/379958048/AI/QT/RI/7809369/ldpe-manual-grade-stretch-film-roll.jpg" alt="Strech Film">
+                <h3>Strech Film</h3>
+                <p>Premium stretch film for efficient, safe, and reliable packaging.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://welpackind.com/wp-content/uploads/2024/05/hdpe-tarpaulin-1.jpg" alt="Tarpaulin">
+                <h3>Tarpaulins</h3>
+                <p>Waterproof and heavy-duty tarpaulins.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/ED/CP/MY-15757764/construction-sheets-500x500.jpg" alt="Polythene">
+                <h3>Polythene Sheets</h3>
+                <p>High-quality polythene for industrial and commercial use.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2023/2/WA/YD/VO/11027987/safety-hand-gloves.jpg" alt="Safety Gloves">
+                <h3>Safety Gloves</h3>
+                <p>Durable safety gloves designed to provide maximum hand protection and comfort.</p>
+            </div>
+            
+
+            
+
+            
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Jaipur Packaging</strong></p>
+        <p>Address: Jaipur, Rajasthan, India</p>
+        <p>Phone: +91 8875069887 | Email: jaipurpackaging@gmail.com</p>
+        <p>&copy; 2026 Jaipur Packaging. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("Welcome to Jaipur Packaging! Products page coming soon.");
+        }
+    </script>
+
+</body>
+</html>

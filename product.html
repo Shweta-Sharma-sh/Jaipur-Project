@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaipur Packaging | Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #1f3c88;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Page Title */
+        .page-title {
+            background-color: #e9eefb;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            color: #1f3c88;
+            font-size: 32px;
+        }
+
+        /* Filter Buttons */
+        .filters {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .filters button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background-color: #1f3c88;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .filters button:hover {
+            background-color: #162c64;
+        }
+
+        /* Products Grid */
+        .products {
+            padding: 0 40px 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .product-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f3c88;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Jaipur Packaging</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title">
+        <h1>Our Products</h1>
+        <p>Wide range of reliable packaging solutions</p>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+        <button onclick="filterProducts('all')">All</button>
+        <button onclick="filterProducts('bags')">Carry Bags</button>
+        <button onclick="filterProducts('tapes')">Tapes</button>
+        <button onclick="filterProducts('plastic')">Polythene</button>
+        <button onclick="filterProducts('cover')">Tarpaulin</button>
+    </div>
+
+    <!-- Products -->
+    <section class="products">
+
+        <div class="product-card bags">
+            <img src="https://5.imimg.com/data5/WR/JY/MY-52341784/pvc-saree-pouch-500x500.jpg" alt="Carry Bags">
+            <h3>Carry Bags</h3>
+            <p>Strong, reusable carry bags for retail and commercial use.</p>
+        </div>
+
+        <div class="product-card tapes">
+            <img src="https://img.4imz.com/media/U5UM4QUP/product/transparent-cello-tape-1744794860.webp" alt="Cello Tape">
+            <h3>Cello Tape</h3>
+            <p>High-adhesive transparent and brown packaging tapes.</p>
+        </div>
+
+        <div class="product-card tapes">
+            <img src="https://www.racknsell.com/public/thumbs/products/210/Deer%20Double%20Sided%20Foam%20Tape_500_500.jpg" alt="Double Sided Tape">
+            <h3>Double-Sided Tape</h3>
+            <p>Perfect for bonding, mounting, and fixing applications.</p>
+        </div>
+
+        <div class="product-card plastic">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuEOAt-0TCvoq6IvIht81UEvqYNKRlZDGPLA&s" alt="Polythene Sheets">
+            <h3>Polythene Sheets</h3>
+            <p>Durable polythene rolls and sheets in various sizes.</p>
+        </div>
+
+        <div class="product-card cover">
+            <img src="https://agri-route.com/cdn/shop/articles/Untitled_design_4.png?v=1702632868&width=1100" alt="Tarpaulin">
+            <h3>Tarpaulin</h3>
+            <p>Heavy-duty waterproof tarpaulins for industrial use.</p>
+        </div>
+
+        <div class="product-card bags">
+            <img src="https://5.imimg.com/data5/AT/QM/MY-8445020/stretch-film-500x500.jpg" alt="Strech Film">
+            <h3>Strech Film</h3>
+            <p>Reliable stretch film for safe and efficient packaging.</p>
+        </div>
+        <div class="product-card rolls">
+            <img src="https://cpimg.tistatic.com/10530671/b/5/Plastic-Bubble-Roll.jpeg" alt="Bubble Roll">
+            <h3>Bubble Roll</h3>
+            <p>Lightweight yet strong bubble roll for reliable shock absorption and secure packaging.</p>
+        </div>
+        <div class="product-card box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRvgJ5GXbaG01WgJbux-eK5w2UPyoLAWrznQ&s" alt="Corrugated Boxes">
+            <h3>Corrugated Boxes</h3>
+            <p>Strong and durable corrugated boxes designed for safe storage and secure transportation.</p>
+        </div>
+        <div class="product-card gloves">
+            <img src="https://5.imimg.com/data5/ANDROID/Default/2022/6/PY/OF/PN/13488996/product-jpeg-500x500.jpg" alt="Safety Gloves">
+            <h3>Safety Gloves</h3>
+            <p>Durable safety gloves designed to provide maximum hand protection and comfort.</p>
+        </div>
+        <div class="product-card ropes">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2022/8/QX/XU/KF/17996065/best-climbing-ropes.jpeg" alt="Ropes">
+            <h3>Ropes</h3>
+            <p>Durable ropes for industrial and commercial applications.</p>
+        </div>
+        
+        <div class="product-card gloves">
+            <img src="https://m.media-amazon.com/images/I/61bqfJa62oL.jpg" alt="Ropes">
+            <h3>PP Rope</h3>
+            <p>Durable safety gloves designed to provide maximum hand protection and comfort.</p>
+        </div>
+        <div class="product-card nets">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/10/350727679/DY/KJ/LL/183716101/fruit-packaging-net-500x500.jpg" alt="Nets">
+            <h3>Nets</h3>
+            <p>Strong and durable nets designed for secure packaging, storage, and protection.</p>
+        </div>
+        <div class="product-card gnets">
+            <img src="https://m.media-amazon.com/images/I/91Ib61+3l8L._AC_UF1000,1000_QL80_.jpg" alt="Gnets">
+            <h3>Green Nets</h3>
+            <p>Versatile nets suitable for industrial, agricultural, and packaging needs.</p>
+        </div>
+        <div class="product-card niwar">
+            <img src="https://m.media-amazon.com/images/I/71Wfeqd4NuL._AC_UF894,1000_QL80_.jpg" alt="Niwar Rolls">
+            <h3>Niwar Rolls</h3>
+            <p>High-quality niwar rolls offering excellent strength and long-lasting performance.</p>
+        </div>
+        <div class="product-card hdp">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2025/2/488272000/RA/HL/DG/79101280/40x18-ft-hdpe-tarpaulin-500x500.jpg" alt="hdp">
+            <h3>HDP Tarpaulins</h3>
+            <p>Weather-resistant HDPE tarpaulins ideal for construction, storage, and transportation.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Jaipur Packaging</strong></p>
+        <p>Jaipur, Rajasthan, India</p>
+        <p>Phone: +91 8875069887 | Email: jaipurpackaging@gmail.com</p>
+        <p>&copy; 2026 Jaipur Packaging</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-card');
+
+            products.forEach(product => {
+                if (category === 'all') {
+                    product.style.display = 'block';
+                } else if (product.classList.contains(category)) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

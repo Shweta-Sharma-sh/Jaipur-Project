@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jaipur Packaging | About Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #1f3c88;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Page Banner */
+        .banner {
+            background: linear-gradient(rgba(31, 60, 136, 0.8), rgba(31, 60, 136, 0.8)),
+                        url("https://images.unsplash.com/photo-1581092334904-4b0a59e0a9b3");
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* About Content */
+        .about-section {
+            padding: 50px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about-section h2 {
+            color: #1f3c88;
+            margin-bottom: 15px;
+        }
+
+        .about-section p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        /* Values Section */
+        .values {
+            background-color: #ffffff;
+            padding: 40px;
+            margin-top: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .value-box {
+            background-color: #e9eefb;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .value-box h3 {
+            margin-bottom: 10px;
+            color: #1f3c88;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f3c88;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+
+            .banner h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Jaipur Packaging</div>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>About Jaipur Packaging</h1>
+        <p>Your trusted partner for quality packaging solutions</p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <h2>Who We Are</h2>
+        <p>
+            Jaipur Packaging is a leading supplier of high-quality packaging materials
+            based in Jaipur, Rajasthan. We specialize in providing reliable and
+            cost-effective packaging solutions for businesses across various industries.
+        </p>
+
+        <p>
+            Our product range includes carry bags, polythene sheets, cello tapes,
+            double-sided tapes, tarpaulins, and many other packaging products designed
+            to meet modern business requirements.
+        </p>
+
+        <div class="values">
+            <h2>Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-box">
+                    <h3>Quality</h3>
+                    <p>We maintain strict quality standards in all our products.</p>
+                </div>
+
+                <div class="value-box">
+                    <h3>Reliability</h3>
+                    <p>On-time delivery and consistent performance you can trust.</p>
+                </div>
+
+                <div class="value-box">
+                    <h3>Customer Focus</h3>
+                    <p>Customer satisfaction is at the center of everything we do.</p>
+                </div>
+
+                <div class="value-box">
+                    <h3>Affordability</h3>
+                    <p>Competitive pricing without compromising on quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Jaipur Packaging</strong></p>
+        <p>Jaipur, Rajasthan, India</p>
+        <p>Phone: +91 8875069887 | Email: jaipurpackaging@gmail.com</p>
+        <p>&copy; 2026 Jaipur Packaging</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Simple welcome message on page load
+        window.onload = function () {
+            console.log("Welcome to the About page of Jaipur Packaging");
+        };
+    </script>
+
+</body>
+</html>
